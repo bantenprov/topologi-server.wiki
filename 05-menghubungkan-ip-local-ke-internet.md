@@ -1,0 +1,1 @@
+# Menghubungkan IP Local ke Internet
