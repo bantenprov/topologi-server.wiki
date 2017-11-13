@@ -13,12 +13,13 @@ Penggunaan subdomain dibawah domain bantenprov.go.id:
 
 # Penggunaan subdomain dibawah subdomain dev.bantenprov.go.id:
 ## Penggunaan subdomain sebagai virtual machine
-Penggunaan subdomain berdasarkan topologi server yang diuraikan dimuka adalah
+Masing - masing subdom ini disimpan dalam 1 vm
 - [Pengembangan Banten satu Data](http://dataset.dev.bantenprov.go.id/) -> http://dataset.dev.bantenprov.go.id/:
 - [Pengembangan Banten Satu Login](http://sso.dev.bantenprov.go.id/) -> http://sso.dev.bantenprov.go.id/:
 - [Pengembangan Banten OS](http://linux.dev.bantenprov.go.id/) -> http://linux.dev.bantenprov.go.id/:
 
 ## Penggunaan subdomain sebagai virtual host
+Semua subdom ini disimpan dalam 1 VM
 - [Pengembangan Dashboard Pimpinan](http://dashboard.dev.bantenprov.go.id/) -> http://dashboard.dev.bantenprov.go.id/;
 - [Pengembangan Portal Pemprov Banten](http://portal.dev.bantenprov.go.id/) -> http://portal.dev.bantenprov.go.id/;
 - [Pengembangan Sistem Informasi Barang Daerah](http://simbada.dev.bantenprov.go.id/) -> http://simbada.dev.bantenprov.go.id/:
