@@ -11,16 +11,18 @@ Penggunaan subdomain dibawah domain bantenprov.go.id:
 - [Yankes](http://yankes.bantenprov.go.id/) -> http://yankes.bantenprov.go.id/:
 - [Task Management](http://pm.bantenprov.go.id/) -> http://pm.bantenprov.go.id/:
 
-Penggunaan subdomain dibawah subdomain dev.bantenprov.go.id:
-# Penggunaan subdomain 
+# Penggunaan subdomain dibawah subdomain dev.bantenprov.go.id:
+## Penggunaan subdomain sebagai virtual machine
 Penggunaan subdomain berdasarkan topologi server yang diuraikan dimuka adalah
+- [Pengembangan Banten satu Data](http://dataset.dev.bantenprov.go.id/) -> http://dataset.dev.bantenprov.go.id/:
+- [Pengembangan Banten Satu Login](http://sso.dev.bantenprov.go.id/) -> http://sso.dev.bantenprov.go.id/:
+- [Pengembangan Banten OS](http://linux.dev.bantenprov.go.id/) -> http://linux.dev.bantenprov.go.id/:
+
+## Penggunaan subdomain sebagai virtual host
 - [Pengembangan Dashboard Pimpinan](http://dashboard.dev.bantenprov.go.id/) -> http://dashboard.dev.bantenprov.go.id/;
 - [Pengembangan Portal Pemprov Banten](http://portal.dev.bantenprov.go.id/) -> http://portal.dev.bantenprov.go.id/;
 - [Pengembangan Sistem Informasi Barang Daerah](http://simbada.dev.bantenprov.go.id/) -> http://simbada.dev.bantenprov.go.id/:
 - [Pengembangan Potret Banten](http://potret.dev.bantenprov.go.id/) -> http://potret.dev.bantenprov.go.id/:
 - [SOP Online](http://sop.dev.bantenprov.go.id/) -> http://sop.dev.bantenprov.go.id/:
-- [Pengembangan Banten satu Data](http://dataset.dev.bantenprov.go.id/) -> http://dataset.dev.bantenprov.go.id/:
-- [Pengembangan Banten Satu Login](http://sso.dev.bantenprov.go.id/) -> http://sso.dev.bantenprov.go.id/:
-- [Pengembangan Banten OS](http://linux.dev.bantenprov.go.id/) -> http://linux.dev.bantenprov.go.id/:
 - [Pengembangan Yankes](http://yankes.dev.bantenprov.go.id/) -> http://yankes.dev.bantenprov.go.id/:
 - [Task Management](http://pm.dev.bantenprov.go.id/) -> http://pm.dev.bantenprov.go.id/:
