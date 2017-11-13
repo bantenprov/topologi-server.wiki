@@ -27,3 +27,8 @@ Semua subdom ini disimpan dalam 1 VM
 - [SOP Online](http://sop.dev.bantenprov.go.id/) -> http://sop.dev.bantenprov.go.id/:
 - [Pengembangan Yankes](http://yankes.dev.bantenprov.go.id/) -> http://yankes.dev.bantenprov.go.id/:
 - [Task Management](http://pm.dev.bantenprov.go.id/) -> http://pm.dev.bantenprov.go.id/:
+
+## Penggunaan subdomain sebagai virtual machine
+Masing - masing subdom ini disimpan dalam 1 VM, hanya bisa diakses dari 10.x.x.x
+- [Pengembangan MysqlDB](http://mysql.dev.bantenprov.go.id/) -> http://mysql.dev.bantenprov.go.id/;
+- [Pengembangan Postgre Sql](http://postgresql.dev.bantenprov.go.id/) -> http://postgresql.dev.bantenprov.go.id/;
