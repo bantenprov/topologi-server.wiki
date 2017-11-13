@@ -10,6 +10,7 @@ Penggunaan subdomain dibawah domain bantenprov.go.id:
 - [Banten OS](http://linux.bantenprov.go.id/) -> http://linux.bantenprov.go.id/:
 - [Yankes](http://yankes.bantenprov.go.id/) -> http://yankes.bantenprov.go.id/:
 - [Task Management](http://pm.bantenprov.go.id/) -> http://pm.bantenprov.go.id/:
+- [Dokumentasi API](http://api.bantenprov.go.id/) -> http://api.bantenprov.go.id/:
 
 # Penggunaan subdomain dibawah subdomain dev.bantenprov.go.id:
 ## Penggunaan subdomain sebagai virtual machine
@@ -24,9 +25,10 @@ Semua subdom ini disimpan dalam 1 VM
 - [Pengembangan Portal Pemprov Banten](http://portal.dev.bantenprov.go.id/) -> http://portal.dev.bantenprov.go.id/;
 - [Pengembangan Sistem Informasi Barang Daerah](http://simbada.dev.bantenprov.go.id/) -> http://simbada.dev.bantenprov.go.id/:
 - [Pengembangan Potret Banten](http://potret.dev.bantenprov.go.id/) -> http://potret.dev.bantenprov.go.id/:
-- [SOP Online](http://sop.dev.bantenprov.go.id/) -> http://sop.dev.bantenprov.go.id/:
+- [Pengembagan SOP Online](http://sop.dev.bantenprov.go.id/) -> http://sop.dev.bantenprov.go.id/:
 - [Pengembangan Yankes](http://yankes.dev.bantenprov.go.id/) -> http://yankes.dev.bantenprov.go.id/:
-- [Task Management](http://pm.dev.bantenprov.go.id/) -> http://pm.dev.bantenprov.go.id/:
+- [Pengembangan Task Management](http://pm.dev.bantenprov.go.id/) -> http://pm.dev.bantenprov.go.id/:
+- [Pengembangan Dokumentasi API](http://api.dev.bantenprov.go.id/) -> http://api.dev.bantenprov.go.id/:
 
 ## Penggunaan subdomain untuk database server sebagai virtual machine
 Masing - masing subdom ini disimpan dalam 1 VM, hanya bisa diakses dari 10.x.x.x
